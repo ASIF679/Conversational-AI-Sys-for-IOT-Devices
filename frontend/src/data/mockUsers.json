@@ -1,0 +1,89 @@
+{
+  "users": [
+    {
+      "user_id": "admin-001",
+      "full_name": "System Admin",
+      "username": "admin",
+      "email": "admin@energymind.dev",
+      "password": "admin123",
+      "role": "admin",
+      "devices": []
+    },
+    {
+      "user_id": "user-1001",
+      "full_name": "John Doe",
+      "username": "johndoe",
+      "email": "john@example.com",
+      "password": "john123",
+      "role": "user",
+      "devices": [
+        {
+          "device_id": "dev-1001",
+          "device_name": "Living Room AC",
+          "type": "Air Conditioner",
+          "status": "online",
+          "total_energy_consumed": 38.7,
+          "last_5_hours_data": [
+            { "from": "2026-04-16T06:00:00.000Z", "average": 1.6 },
+            { "from": "2026-04-16T07:00:00.000Z", "average": 1.9 },
+            { "from": "2026-04-16T08:00:00.000Z", "average": 2.4 },
+            { "from": "2026-04-16T09:00:00.000Z", "average": 2.1 },
+            { "from": "2026-04-16T10:00:00.000Z", "average": 1.8 }
+          ]
+        },
+        {
+          "device_id": "dev-1002",
+          "device_name": "Kitchen Refrigerator",
+          "type": "Refrigerator",
+          "status": "online",
+          "total_energy_consumed": 21.9,
+          "last_5_hours_data": [
+            { "from": "2026-04-16T06:00:00.000Z", "average": 0.9 },
+            { "from": "2026-04-16T07:00:00.000Z", "average": 1.0 },
+            { "from": "2026-04-16T08:00:00.000Z", "average": 1.1 },
+            { "from": "2026-04-16T09:00:00.000Z", "average": 1.0 },
+            { "from": "2026-04-16T10:00:00.000Z", "average": 0.8 }
+          ]
+        },
+        {
+          "device_id": "dev-1003",
+          "device_name": "Smart Water Heater",
+          "type": "Water Heater",
+          "status": "offline",
+          "total_energy_consumed": 13.4,
+          "last_5_hours_data": [
+            { "from": "2026-04-16T06:00:00.000Z", "average": 0.4 },
+            { "from": "2026-04-16T07:00:00.000Z", "average": 0.7 },
+            { "from": "2026-04-16T08:00:00.000Z", "average": 0.9 },
+            { "from": "2026-04-16T09:00:00.000Z", "average": 0.5 },
+            { "from": "2026-04-16T10:00:00.000Z", "average": 0.2 }
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user-1002",
+      "full_name": "Sarah Khan",
+      "username": "sarahk",
+      "email": "sarah@example.com",
+      "password": "sarah123",
+      "role": "user",
+      "devices": [
+        {
+          "device_id": "dev-2001",
+          "device_name": "Bedroom Fan",
+          "type": "Fan",
+          "status": "online",
+          "total_energy_consumed": 9.6,
+          "last_5_hours_data": [
+            { "from": "2026-04-16T06:00:00.000Z", "average": 0.3 },
+            { "from": "2026-04-16T07:00:00.000Z", "average": 0.4 },
+            { "from": "2026-04-16T08:00:00.000Z", "average": 0.5 },
+            { "from": "2026-04-16T09:00:00.000Z", "average": 0.6 },
+            { "from": "2026-04-16T10:00:00.000Z", "average": 0.4 }
+          ]
+        }
+      ]
+    }
+  ]
+}

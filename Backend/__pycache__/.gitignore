@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual Environment
+env/
+venv/
+.venv/
+
+# Environment Variables
+.env
+.env.*
+
+# Pytest and test cache
+.pytest_cache/
+.cache/
+.coverage
+htmlcov/
+
+# mypy and other type checking tools
+.mypy_cache/
+.dmypy.json
+.pytype/
+
+# Logs
+*.log
+logs/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Pydantic compiled models (if used)
+*.pydantic_cache/
+
+# SQLite or local databases
+*.db
+*.sqlite3
+
+# FastAPI static/media (if dynamically generated)
+static/
+media/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Docker
+*.pid
+*.tar
+docker-compose.override.yml
+
+# Migration and alembic files (optional)
+alembic.ini
+migrations/
+
+# Coverage report
+coverage.xml
+
+# Local development config
+*.local

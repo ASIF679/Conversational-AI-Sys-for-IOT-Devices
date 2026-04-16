@@ -1,0 +1,1 @@
+SELECT AVG(energy_consumed) as average_energy FROM iot_data INNER JOIN devices ON devices.id = iot_data.device_id WHERE device_name ILIKE '%Pool Pump%';

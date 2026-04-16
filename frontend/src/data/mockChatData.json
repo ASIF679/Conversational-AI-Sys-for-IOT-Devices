@@ -1,0 +1,57 @@
+{
+  "defaultResponse": {
+    "message": "Here is a quick summary: your home load is stable right now. For better savings, run heavy appliances during off-peak hours, keep AC at 24-26 C, and monitor standby usage.",
+    "data": {
+      "type": "total_consumption",
+      "value": "18.9 kWh",
+      "comparison": "+4% vs yesterday",
+      "cost": "$2.84"
+    }
+  },
+  "rules": [
+    {
+      "keywords": ["fridge", "refrigerator", "cooling"],
+      "message": "Your refrigerator consumed 3.2 kWh yesterday, slightly above its 7-day average of 2.8 kWh. Clean the back coils and avoid frequent door openings to improve efficiency.",
+      "data": {
+        "type": "energy_usage",
+        "device": "Kitchen Refrigerator",
+        "value": "3.2 kWh",
+        "comparison": "+14% vs average",
+        "trend": "up",
+        "chart": [0.6, 0.7, 0.5, 0.8, 0.6, 0.7, 0.9]
+      }
+    },
+    {
+      "keywords": ["top devices", "highest", "most power", "which devices"],
+      "message": "These are your top consuming devices today based on current telemetry:",
+      "data": {
+        "type": "top_devices",
+        "devices": [
+          { "name": "Living Room AC", "usage": "6.2 kWh", "percentage": 62 },
+          { "name": "Kitchen Refrigerator", "usage": "2.4 kWh", "percentage": 24 },
+          { "name": "Water Heater", "usage": "1.4 kWh", "percentage": 14 }
+        ]
+      }
+    },
+    {
+      "keywords": ["ac", "air conditioner", "last week", "weekly"],
+      "message": "Your AC weekly trend shows evening spikes between 7 PM and 10 PM. Enabling eco mode during those hours can cut usage by around 10-15%.",
+      "data": {
+        "type": "weekly_usage",
+        "total": "43.6 kWh",
+        "average": "6.2 kWh/day",
+        "chart": [5.1, 6.0, 6.7, 5.8, 7.0, 6.4, 6.6]
+      }
+    },
+    {
+      "keywords": ["today", "total", "consumption", "bill", "cost"],
+      "message": "Total estimated consumption for today is 18.9 kWh. If this pattern continues, your monthly bill is projected to be around $84-$92.",
+      "data": {
+        "type": "total_consumption",
+        "value": "18.9 kWh",
+        "comparison": "+4% vs yesterday",
+        "cost": "$2.84"
+      }
+    }
+  ]
+}
